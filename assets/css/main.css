@@ -8706,16 +8706,16 @@ html.lenis body {
 
 /* HEADER CSS */
 .main-menu ul li.active > a {
-  color: var(--rs-theme-orange);
+  color: #8b070e;
 }
 .main-menu ul li a.active {
-  color: var(--rs-theme-orange);
+  color: #8b070e;
 }
 .main-menu > ul {
   display: inline-flex;
 }
 .main-menu > ul > li:hover > a {
-  color: #8b070e;;
+  color: #8b070e;
 }
 .main-menu > ul > li:hover > a::before {
   opacity: 1;
@@ -10969,7 +10969,7 @@ font-size: 22px;
   }
 }
 .rs-footer-two.has-space > .rs-footer-top {
-  padding: 0px 0 90px;
+  padding: 0px 0 0px;
 }
 @media only screen and (max-width: 767px) {
   .rs-footer-two.has-space > .rs-footer-top {
